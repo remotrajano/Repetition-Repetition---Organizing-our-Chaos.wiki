@@ -1,0 +1,2 @@
+There's this question I'd want to ask you: do you mean this is not real theatre but only the rehearsal of a bigger play?
+[https://en.wikipedia.org/wiki/Rehearsal](https://en.wikipedia.org/wiki/Rehearsal)
